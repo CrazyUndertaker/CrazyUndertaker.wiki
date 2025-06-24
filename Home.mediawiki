@@ -1,1 +1,1 @@
-This text is '''bold''' and this is ''italic'' or not? ''''bold & italic''''
+This text is '''bold''' and this is ''italic'' or not? '''''bold & italic'''''
