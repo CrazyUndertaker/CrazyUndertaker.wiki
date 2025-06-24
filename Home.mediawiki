@@ -1,1 +1,9 @@
 This text is '''bold''' and this is ''italic'' or not? '''''bold & italic'''''
+
+<code>
+#!/usr/bin/env python3
+
+import system
+
+# ''''EOF''''
+</code>
