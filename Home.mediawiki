@@ -5,5 +5,7 @@ This text is '''bold''' and this is ''italic'' or not? '''''bold & italic'''''
 
 import system
 
-# ''''EOF''''
+print("Hello %s!\n" % ("World"))
+
+# EOF
 </code>
